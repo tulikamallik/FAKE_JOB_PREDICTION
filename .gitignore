@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Old model formats (removed from project)
+*.pkl
+*.joblib
+
+# Trained BERT artifacts (large; run train.py to generate)
+bert_model/
+tokenizer/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and local files
+*.log
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

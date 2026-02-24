@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Job Detection</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        label, input, textarea, select { display: block; margin-bottom: 10px; width: 100%; }
+        input, textarea, select { padding: 8px; }
+    </style>
+</head>
+<body>
+    <h2>Enter Job Posting Details</h2>
+    <form action="/predict" method="post">
+        <label>Title:</label><input type="text" name="title" required>
+        <label>Company Profile:</label><textarea name="company_profile" required></textarea>
+        <label>Description:</label><textarea name="description" required></textarea>
+        <label>Requirements:</label><textarea name="requirements" required></textarea>
+        <label>Benefits:</label><textarea name="benefits" required></textarea>
+        
+        <label>Employment Type:</label>
+        <select name="employment_type" required>
+            <option value="Full-time">Full-time</option>
+            <option value="Part-time">Part-time</option>
+            <option value="Contract">Contract</option>
+            <option value="Temporary">Temporary</option>
+            <option value="missing">Other</option>
+        </select>
+
+        <label>Required Experience:</label>
+        <select name="required_experience" required>
+            <option value="Internship">Internship</option>
+            <option value="Entry level">Entry level</option>
+            <option value="Mid-Senior level">Mid-Senior level</option>
+            <option value="Executive">Executive</option>
+            <option value="missing">Other</option>
+        </select>
+
+        <label>Required Education:</label>
+        <select name="required_education" required>
+            <option value="Bachelor's Degree">Bachelor's Degree</option>
+            <option value="Master's Degree">Master's Degree</option>
+            <option value="High School or equivalent">High School or equivalent</option>
+            <option value="missing">Other</option>
+        </select>
+
+        <label>Industry:</label>
+<select name="industry" required>
+    <option value="Information Technology">Information Technology</option>
+    <option value="Health, Wellness and Fitness">Health, Wellness and Fitness</option>
+    <option value="Education">Education</option>
+    <option value="Financial Services">Financial Services</option>
+    <option value="Marketing and Advertising">Marketing and Advertising</option>
+    <option value="Construction">Construction</option>
+    <option value="Retail">Retail</option>
+    <option value="Real Estate">Real Estate</option>
+    <option value="Human Resources">Human Resources</option>
+    <option value="missing">Other</option>
+</select>
+
+<label>Function:</label>
+<select name="function" required>
+    <option value="Engineering">Engineering</option>
+    <option value="Sales">Sales</option>
+    <option value="Marketing">Marketing</option>
+    <option value="Information Technology">Information Technology</option>
+    <option value="Administrative">Administrative</option>
+    <option value="Design">Design</option>
+    <option value="Customer Service">Customer Service</option>
+    <option value="Human Resources">Human Resources</option>
+    <option value="Business Development">Business Development</option>
+    <option value="missing">Other</option>
+</select>
+
+
+        <input type="submit" value="Predict">
+    </form>
+</body>
+</html>
